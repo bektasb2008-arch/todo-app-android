@@ -1,0 +1,29 @@
+# Gradle files
+.gradle/
+build/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Android Studio generated files
+.idea/
+.DS_Store
+*.ipr
+*.iml
+*.iws
+
+# IntelliJ
+*.log
+
+# Android Studio
+*.apk
+*.ap_
+*.dex
+*.class
+.classpath
+.project
+.settings/
+
+# Local environment
+.env
+.env.local

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Список Задач</string>
+    <string name="enter_task">Введите задачу...</string>
+    <string name="add_task">Добавить</string>
+    <string name="delete">Удалить</string>
+    <string name="update_task">Обновить</string>
+    <string name="cancel">Отмена</string>
+    <string name="task_title">Название задачи</string>
+    <string name="task_description">Описание (опционально)</string>
+    <string name="enter_description">Введите описание...</string>
+    <string name="no_tasks">Нет задач</string>
+</resources>
